@@ -11,3 +11,5 @@ A Chrome extension that saves quotes from web pages with their citations.
 1. Download this repository (Code > Download ZIP) and extract it
 2. Open chrome://extensions and turn on Developer mode
 3. Click "Load unpacked" and select the folder
+
+![Research Clipper screenshot](screenshot.png)
