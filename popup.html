@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    width: 340px; margin: 0; padding: 18px;
+    background: #faf8f3; color: #222;
+    font-family: "Segoe UI", sans-serif; font-size: 13px;
+  }
+  h2 {
+    margin: 0 0 12px; padding-bottom: 10px;
+    font: normal 20px Georgia, serif;
+    border-bottom: 1px solid #222;
+  }
+  button {
+    background: none; border: 1px solid #222; border-radius: 3px;
+    padding: 5px 12px; font: inherit; font-size: 12px; cursor: pointer;
+  }
+  button:hover { background: #222; color: #faf8f3; }
+  #list { margin-top: 6px; max-height: 360px; overflow-y: auto; }
+  .clip { padding: 14px 0; border-bottom: 1px solid #ddd8cc; }
+  .clip div { font-family: Georgia, serif; line-height: 1.55; overflow-wrap: anywhere; }
+  .clip a { display: block; margin: 6px 0; color: #6b665c; font-size: 11.5px; overflow-wrap: anywhere; }  .clip button { border: 0; padding: 0; color: #9b2c2c; }
+  .clip button:hover { background: none; color: #9b2c2c; text-decoration: underline; }
+    select { font: inherit; font-size: 12px; padding: 4px; border: 1px solid #222;
+           border-radius: 3px; background: #faf8f3; }
+</style>
+</head>
+<body>
+  <h2>Research Clipper</h2>
+  <select id="style">
+  <option value="ieee">IEEE</option>
+  <option value="apa">APA</option>
+</select>
+  <button id="copy">Copy all</button>
+  <button id="download">Download</button>
+  <div id="list"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
